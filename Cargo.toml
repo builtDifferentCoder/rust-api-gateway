@@ -26,7 +26,7 @@ prometheus = { version = "0.13", features = ["protobuf"] }
 once_cell = "1.19"
 
 # JWT Authentication
-jsonwebtoken = "9.2"
+jsonwebtoken = "10.3"
 chrono = { version = "0.4", features = ["serde"] }
 
 # Health checks
